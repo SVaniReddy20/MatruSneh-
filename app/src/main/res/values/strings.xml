@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Matru-Sneh</string>
+    <string name="app_name_kannada">ಮಾತೃ ಸ್ನೇಹ</string>
+    <string name="tagline">Your Pocket Pregnancy Guide</string>
+    <string name="tagline_kannada">ನಿಮ್ಮ ಗರ್ಭಾವಸ್ಥೆ ಮಾರ್ಗದರ್ಶಿ</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_kicks">Kicks</string>
+    <string name="nav_nutrition">Nutrition</string>
+    <string name="nav_health">Health</string>
+
+    <!-- Home Screen -->
+    <string name="current_week">Current Week</string>
+    <string name="week_of_pregnancy">Week of Pregnancy</string>
+    <string name="next_checkup">Next Check-up</string>
+    <string name="days">days</string>
+    <string name="todays_kicks">Today\'s Kicks</string>
+    <string name="kicks_logged">kicks logged</string>
+    <string name="nutrition_today">Nutrition</string>
+    <string name="items_today">items today</string>
+    <string name="weekly_kick_activity">Weekly Kick Activity</string>
+    <string name="view_danger_signs">Tap to check symptoms and get guidance</string>
+    <string name="danger_signs_title">⚠ Danger Signs to Watch</string>
+
+    <!-- Kick Counter -->
+    <string name="kick_counter">Kick Counter</string>
+    <string name="track_movements">Track baby movements</string>
+    <string name="tap_baby_moved">TAP\nBaby Moved!</string>
+    <string name="kicks_today">kicks today</string>
+    <string name="normal_range">✓ Normal range (≥10 in 2 hrs)</string>
+    <string name="keep_counting">Keep counting…</string>
+    <string name="last_kick">Last kick: </string>
+    <string name="kick_log_title">Today\'s Kick Log</string>
+    <string name="weekly_table_title">Kicks Per Hour — This Week</string>
+    <string name="reset_kicks">Reset Session</string>
+    <string name="double_tap_warning">Please tap only once per kick.</string>
+
+    <!-- Nutrition -->
+    <string name="nutrition_plate">Nutrition Plate</string>
+    <string name="daily_checklist">Daily food checklist</string>
+    <string name="todays_progress">Today\'s Progress</string>
+    <string name="tip_title">ಇಂದಿನ ಸಲಹೆ (Today\'s Tip)</string>
+    <string name="nutrition_tip">Ragi + dal together give complete protein. Try ragi mudde with sambar today!</string>
+    <string name="grains_section">Grains &amp; Cereals</string>
+    <string name="pulses_section">Pulses &amp; Protein</string>
+    <string name="greens_section">Greens &amp; Vegetables</string>
+
+    <!-- Health Alerts -->
+    <string name="health_alerts">Health Alerts</string>
+    <string name="danger_sign_checker">Danger sign checker</string>
+    <string name="experiencing_symptoms">Are you experiencing any of these?</string>
+    <string name="tap_symptom">Tap any symptom you are feeling right now</string>
+    <string name="emergency_contacts">Emergency Contacts</string>
+    <string name="asha_worker">ASHA Worker</string>
+    <string name="phc_hospital">PHC Hospital</string>
+
+    <!-- Alert Messages -->
+    <string name="seek_help_title">⚠ Seek Help Immediately!</string>
+    <string name="seek_help_message">This is a danger sign.\n\nGo to the nearest hospital NOW.\nCall your ASHA worker immediately.\n\nತಕ್ಷಣ ಆಸ್ಪತ್ರೆಗೆ ಹೋಗಿ!</string>
+    <string name="call_asha">Call ASHA Worker</string>
+    <string name="go_hospital">Go to Hospital</string>
+    <string name="see_doctor_title">See a Doctor Today</string>
+    <string name="see_doctor_message">This symptom needs medical attention within 24 hours. Contact your ASHA worker or visit the PHC.</string>
+    <string name="normal_symptom_title">Common in Pregnancy</string>
+    <string name="normal_symptom_message">This is normal. Rest well, eat small meals, and mention it at your next check-up if it continues.</string>
+
+    <!-- Notifications -->
+    <string name="reminder_channel_name">Check-up Reminders</string>
+    <string name="reminder_channel_desc">Reminders for upcoming scans and vaccinations</string>
+    <string name="reminder_title">Check-up Reminder</string>
+
+    <!-- Buttons -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="call">Call</string>
+</resources>

@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "com.matrusneh.app-mergeDebugResources-55:/layout/item_kick_log.xml",
+        "source": "com.matrusneh.app-main-58:/layout/item_kick_log.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-mergeDebugResources-55:/layout/item_symptom.xml",
+        "source": "com.matrusneh.app-main-58:/layout/item_symptom.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-mergeDebugResources-55:/layout/fragment_alerts.xml",
+        "source": "com.matrusneh.app-main-58:/layout/fragment_alerts.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-mergeDebugResources-55:/layout/fragment_kick.xml",
+        "source": "com.matrusneh.app-main-58:/layout/fragment_kick.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-mergeDebugResources-55:/layout/activity_main.xml",
+        "source": "com.matrusneh.app-main-58:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-mergeDebugResources-55:/layout/fragment_nutrition.xml",
+        "source": "com.matrusneh.app-main-58:/layout/fragment_nutrition.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-mergeDebugResources-55:/layout/item_nutrition.xml",
+        "source": "com.matrusneh.app-main-58:/layout/item_nutrition.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-mergeDebugResources-55:/layout/fragment_home.xml",
+        "source": "com.matrusneh.app-main-58:/layout/fragment_home.xml"
+    }
+]

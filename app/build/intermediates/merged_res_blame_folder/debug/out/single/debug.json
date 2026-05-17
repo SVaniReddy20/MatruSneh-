@@ -1,0 +1,166 @@
+[
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_bg_pregnancy_week_card.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/bg_pregnancy_week_card.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.matrusneh.app-main-58:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/layout_fragment_nutrition.xml.flat",
+        "source": "com.matrusneh.app-main-58:/layout/fragment_nutrition.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_bg_kick_dot.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/bg_kick_dot.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_ic_bell.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/ic_bell.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_bg_danger_card.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/bg_danger_card.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_ic_health.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/ic_health.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/layout_item_kick_log.xml.flat",
+        "source": "com.matrusneh.app-main-58:/layout/item_kick_log.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_bg_pill_red.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/bg_pill_red.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_bg_card.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_bg_pill_orange.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/bg_pill_orange.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_ic_phone.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/ic_phone.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_bg_severity_dot.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/bg_severity_dot.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_bg_alert_response.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/bg_alert_response.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_ic_kick.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/ic_kick.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_ic_checkbox_checked.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/ic_checkbox_checked.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_ic_warning.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/ic_warning.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_bg_tip_card.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/bg_tip_card.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_bg_checkbox_checked.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/bg_checkbox_checked.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_ic_chevron_right.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/ic_chevron_right.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/font_noto_sans_kannada.ttf.flat",
+        "source": "com.matrusneh.app-main-58:/font/noto_sans_kannada.ttf"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/layout_fragment_home.xml.flat",
+        "source": "com.matrusneh.app-main-58:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/color_bottom_nav_selector.xml.flat",
+        "source": "com.matrusneh.app-main-58:/color/bottom_nav_selector.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_bg_pill_blue.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/bg_pill_blue.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_ic_nutrition.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/ic_nutrition.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_bg_countdown_ring.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/bg_countdown_ring.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_ic_checkbox_unchecked.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/ic_checkbox_unchecked.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/layout_fragment_alerts.xml.flat",
+        "source": "com.matrusneh.app-main-58:/layout/fragment_alerts.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_bg_kick_button.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/bg_kick_button.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_ic_home.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/layout_activity_main.xml.flat",
+        "source": "com.matrusneh.app-main-58:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_nutrition_progress_bar.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/nutrition_progress_bar.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_ic_notification.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/ic_notification.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_bg_call_button.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/bg_call_button.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/layout_fragment_kick.xml.flat",
+        "source": "com.matrusneh.app-main-58:/layout/fragment_kick.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/navigation_nav_graph.xml.flat",
+        "source": "com.matrusneh.app-main-58:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/layout_item_nutrition.xml.flat",
+        "source": "com.matrusneh.app-main-58:/layout/item_nutrition.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_bg_pill_green.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/bg_pill_green.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/layout_item_symptom.xml.flat",
+        "source": "com.matrusneh.app-main-58:/layout/item_symptom.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_ic_hospital.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/ic_hospital.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-merged_res-56:/drawable_bg_checkbox_unchecked.xml.flat",
+        "source": "com.matrusneh.app-main-58:/drawable/bg_checkbox_unchecked.xml"
+    }
+]

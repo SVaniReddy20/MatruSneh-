@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.MatruSneh" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/text_on_primary</item>
+        <item name="colorSecondary">@color/accent_green</item>
+        <item name="colorOnSecondary">@color/text_on_primary</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/card_bg</item>
+
+        <!-- Bottom Navigation styling -->
+        <item name="bottomNavigationStyle">@style/MatruSnehBottomNav</item>
+
+        <!-- Card styling -->
+        <item name="materialCardViewStyle">@style/MatruSnehCard</item>
+    </style>
+
+    <style name="MatruSnehBottomNav" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="android:background">@color/card_bg</item>
+        <item name="itemIconTint">@color/bottom_nav_selector</item>
+        <item name="itemTextColor">@color/bottom_nav_selector</item>
+        <item name="elevation">8dp</item>
+    </style>
+
+    <style name="MatruSnehCard" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/card_bg</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">0.5dp</item>
+        <item name="strokeColor">@color/border_light</item>
+    </style>
+
+    <!-- Header style used in all screens -->
+    <style name="AppHeader">
+        <item name="android:background">@color/primary</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">16dp</item>
+    </style>
+
+    <!-- Section label style -->
+    <style name="SectionLabel">
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">4dp</item>
+    </style>
+
+    <!-- Pill / Badge styles -->
+    <style name="Pill">
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="android:paddingTop">3dp</item>
+        <item name="android:paddingBottom">3dp</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="Pill.Green">
+        <item name="android:background">@drawable/bg_pill_green</item>
+        <item name="android:textColor">@color/accent_green</item>
+    </style>
+
+    <style name="Pill.Orange">
+        <item name="android:background">@drawable/bg_pill_orange</item>
+        <item name="android:textColor">@color/accent_orange</item>
+    </style>
+
+    <style name="Pill.Red">
+        <item name="android:background">@drawable/bg_pill_red</item>
+        <item name="android:textColor">@color/primary</item>
+    </style>
+
+    <style name="Pill.Blue">
+        <item name="android:background">@drawable/bg_pill_blue</item>
+        <item name="android:textColor">@color/accent_blue</item>
+    </style>
+
+</resources>
